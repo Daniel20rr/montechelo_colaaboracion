@@ -1,0 +1,10 @@
+<h2>Crear Usuario</h2>
+
+<form (ngSubmit)="guardarUsuario()">
+
+  <input type="text" [(ngModel)]="usuario.name" name="name" placeholder="Nombre" required />
+
+  <input type="email" [(ngModel)]="usuario.email" name="email" placeholder="Correo" required />
+
+  <button type="submit">Guardar</button>
+</form>
